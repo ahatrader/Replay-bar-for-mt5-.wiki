@@ -1,4 +1,4 @@
-?? Replay EA — TradingView-style Bar Replay for MetaTrader 5
+ Replay EA — TradingView-style Bar Replay for MetaTrader 5
 
 An educational/practice Expert Advisor that brings TradingView's popular "Bar Replay" feature into MetaTrader 5. Instead of just staring at historical charts, you step through them candle by candle, exactly as if it were live, and can open virtual trades in the moment to test whether your read on the market was right — with zero real money at risk.
 
@@ -12,6 +12,8 @@ Key features:
  Trade stats and history: trade count, win rate, total P/L, plus a CSV export of every closed trade.
  Trading session markers (Asian, London, New York) drawn directly on the chart.
  A clean, bilingual control panel (Persian/English), switchable with one click, positionable in any of the four chart corners.
+
+
 
 Who is it for?
 Traders who want to backtest their strategy on real historical price data without risk, sharpen their decision-making speed and trading psychology, or simply learn price action step by step — basically TradingView's Replay mode, but free and built right into MetaTrader.
